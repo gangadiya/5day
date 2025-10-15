@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkrishabh_product_help_docs=globalThis.webpackChunkrishabh_product_help_docs||[]).push([[1889],{2216:o=>{o.exports=JSON.parse('{"metadata":{"permalink":"/php/rishabh-product-help/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
